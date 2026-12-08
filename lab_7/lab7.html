@@ -1,39 +1,242 @@
-# Tasks
+<html>
+    <head>
+        <script src="./script.js"></script>
+    </head>
+    <body>
+        <!-- ЗАВДАННЯ 1 -->
+        <h1>Завдання 1</h1>
+        <h2>Площа трикутника за трьома сторонами</h2>
 
-Реалізувати всі завдання в одній html сторінці. Можна реалізувати завдання в окремих js файлах. Введення данних користувач робить зі сторінки.
+        <p class="lead">
+            Введи довжини трьох сторін — калькулятор порахує площу.
+            <br>
+            <span class="formula">
+                S = √(p · (p − a) · (p − b) · (p − c)),
+                де p = (a + b + c) / 2
+            </span>
+        </p>
 
-## Task 1
+        <section id="task1">
+            <form id="form">
+                <h2>Сторони трикутника</h2>
 
-Реалізувати онлайн калькулятор, який буде розраховувати площу трикутника за трьома сторонами за допомогою формули Герона
+                <label for="a">Сторона a
+                    <input type="text" id="a" placeholder="Наприклад, 3">
+                </label>
 
-## Task 2
+                <label for="b">Сторона b
+                    <input type="text" id="b" placeholder="Наприклад, 4">
+                </label>
 
-Реалізувати онлайн калькулятор, який буде розраховувати площу трикутника за двома сторонами і кутом між ними
+                <label for="c">Сторона c
+                    <input type="text" id="c" placeholder="Наприклад, 5">
+                </label>
 
-## Task 3
+                <div class="buttons">
+                    <button class="primary" type="submit">Порахувати площу</button>
+                </div>
 
-Реалізувати онлайн калькулятор, який буде розраховувати площу трикутника за стороною трикутника і висотою
+                <div id="error" role="alert" hidden></div>
+            </form>
 
-## Task 4
+            <div id="result" hidden>
+                <div class="answer" id="answer"></div>
+                <ol class="steps" id="steps"></ol>
+            </div>
+        </section>
 
-Реалізувати онлайн калькулятор, який буде розраховувати площу трикутника за стороною трикутника і висотою
+    <!-- ЗАВДАННЯ 2 -->
+        <h1>Завдання 2</h1>
+        <h2>Площа трикутника за двома сторонами і кутом між ними</h2>
 
-## Task 5
+        <p class="lead">
+            Введи дві сторони та кут між ними.
+            <br>
+            <span class="formula">S = (a · b · sin(α)) / 2</span>
+        </p>
 
-Реалізувати онлайн калькулятор, який буде розраховувати площу трикутника за трьома сторонами і радіусом описаного кола
+        <section>
+            <form id="form2">
+                <label>Сторона a
+                    <input type="number" id="a2" step="any" placeholder="Наприклад, 5">
+                </label>
 
-## Task 6
+                <label>Сторона b
+                    <input type="number" id="b2" step="any" placeholder="Наприклад, 7">
+                </label>
 
-Реалізувати онлайн калькулятор, який дозволяє ввести число, після чого ми перевіряємо чи число є паліндромом і виводимо результат на сторінку 
+                <label>Кут між сторонами (градуси)
+                    <input type="number" id="angle2" step="any" placeholder="Наприклад, 60">
+                </label>
 
-## Task 7
+                <button class="primary" type="submit">Порахувати площу</button>
+                <div class="answer" id="result2"></div>
+            </form>
+        </section>
 
-Реалізувати онлайн калькулятор, який дозволяє ввести два слова і перевіряє чи з букв першого слова можна отримати друге слово. Якщо так, то вивести текст "анаграма", якщо ні - "не анаграма". Усі букви першого слова мають бути використані
+    <!-- ЗАВДАННЯ 3 -->
+        <h1>Завдання 3</h1>
+        <h2>Площа трикутника за стороною і висотою</h2>
 
-## Task 8
+        <p class="lead">
+            Введи довжину основи та висоту, проведену до неї.
+            <br>
+            <span class="formula">S = (a · h) / 2</span>
+        </p>
 
-Реалізувати онлайн калькулятор, який дозволяє ввести число яке є порядковим номером числа у послідовності Фібаначі (1,1,2,3,5,8,13,21,34, ...) і вивести відповідне число з послідоності на екран
+        <section>
+            <form id="form3">
+                <label>Основа трикутника
+                    <input type="number" id="base3" step="any" placeholder="Наприклад, 10">
+                </label>
 
-## Task 9
+                <label>Висота трикутника
+                    <input type="number" id="height3" step="any" placeholder="Наприклад, 6">
+                </label>
 
-Реалізувати онлайн калькулятор, який дозволяє ввести число і перевірити чи воно належить послідовності Фібаначі (1,1,2,3,5,8,13,21,34, ...)
+                <button class="primary" type="submit">Порахувати площу</button>
+                <div class="answer" id="result3"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 4 -->
+        <h1>Завдання 4</h1>
+        <h2>Площа трикутника за стороною і висотою</h2>
+
+        <p class="lead">
+            Введи сторону трикутника та відповідну висоту.
+            <br>
+            <span class="formula">S = (a · h) / 2</span>
+        </p>
+
+        <section>
+            <form id="form4">
+                <label>Сторона трикутника
+                    <input type="number" id="side4" step="any" placeholder="Наприклад, 8">
+                </label>
+
+                <label>Висота до цієї сторони
+                    <input type="number" id="height4" step="any" placeholder="Наприклад, 5">
+                </label>
+
+                <button class="primary" type="submit">Порахувати площу</button>
+                <div class="answer" id="result4"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 5 -->
+        <h1>Завдання 5</h1>
+        <h2>Площа трикутника за трьома сторонами і радіусом описаного кола</h2>
+
+        <p class="lead">
+            Введи три сторони та радіус описаного кола.
+            <br>
+            <span class="formula">S = (a · b · c) / (4 · R)</span>
+        </p>
+
+        <section>
+            <form id="form5">
+                <label>Сторона a
+                    <input type="number" id="a5" step="any" placeholder="Наприклад, 3">
+                </label>
+
+                <label>Сторона b
+                    <input type="number" id="b5" step="any" placeholder="Наприклад, 4">
+                </label>
+
+                <label>Сторона c
+                    <input type="number" id="c5" step="any" placeholder="Наприклад, 5">
+                </label>
+
+                <label>Радіус описаного кола R
+                    <input type="number" id="r5" step="any" placeholder="Наприклад, 2.5">
+                </label>
+
+                <button class="primary" type="submit">Порахувати площу</button>
+                <div class="answer" id="result5"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 6 -->
+        <h1>Завдання 6</h1>
+        <h2>Перевірка числа на паліндром</h2>
+
+        <p class="lead">
+            Введи число, щоб перевірити, чи читається воно однаково зліва направо і справа наліво.
+        </p>
+
+        <section>
+            <form id="form6">
+                <label>Введи число
+                    <input type="text" id="number6" placeholder="Наприклад, 12321">
+                </label>
+
+                <button class="primary" type="submit">Перевірити</button>
+                <div class="answer" id="result6"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 7 -->
+        <h1>Завдання 7</h1>
+        <h2>Перевірка слів на анаграму</h2>
+
+        <p class="lead">
+            Введи два слова. Програма перевірить, чи можна з букв першого слова отримати друге.
+        </p>
+
+        <section>
+            <form id="form7">
+                <label>Перше слово
+                    <input type="text" id="word1" placeholder="Наприклад, кот">
+                </label>
+
+                <label>Друге слово
+                    <input type="text" id="word2" placeholder="Наприклад, ток">
+                </label>
+
+                <button class="primary" type="submit">Перевірити</button>
+                <div class="answer" id="result7"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 8 -->
+        <h1>Завдання 8</h1>
+        <h2>Пошук числа Фібоначчі за порядковим номером</h2>
+
+        <p class="lead">
+            Введи порядковий номер числа у послідовності Фібоначчі.
+            <br>
+            <span class="formula">1, 1, 2, 3, 5, 8, 13, 21, 34...</span>
+        </p>
+
+        <section>
+            <form id="form8">
+                <label>Порядковий номер
+                    <input type="number" id="position8" min="1" step="1" placeholder="Наприклад, 7">
+                </label>
+
+                <button class="primary" type="submit">Знайти число</button>
+                <div class="answer" id="result8"></div>
+            </form>
+        </section>
+
+    <!-- ЗАВДАННЯ 9 -->
+        <h1>Завдання 9</h1>
+        <h2>Перевірка числа на належність до послідовності Фібоначчі</h2>
+
+        <p class="lead">
+            Введи число, щоб перевірити, чи є воно числом Фібоначчі.
+        </p>
+
+        <section>
+            <form id="form9">
+                <label>Введи число
+                    <input type="number" id="number9" min="1" step="1" placeholder="Наприклад, 21">
+                </label>
+
+                <button class="primary" type="submit">Перевірити</button>
+                <div class="answer" id="result9"></div>
+            </form>
+        </section>
+    </body>
+</html>
