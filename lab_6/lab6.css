@@ -101,6 +101,7 @@ body {
     justify-content: space-between;
     align-items: end;
     gap: 30px;
+    position: relative;
 }
 
 .description {
@@ -117,7 +118,9 @@ body {
 }
 
 .scroll-circle {
-    position: relative;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
     width: 100px;
     height: 100px;
 }
