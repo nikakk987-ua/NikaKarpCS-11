@@ -143,8 +143,7 @@ document.getElementById('root').innerHTML = `
         </section>
       </div>
     </div>
-  </footer>
-`;
+  </footer>`;
 
 const cartCountElement = document.querySelector('.cart-count');
 const cartButton = document.querySelector('.cart-button');
