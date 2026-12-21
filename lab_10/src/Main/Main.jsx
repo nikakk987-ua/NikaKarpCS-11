@@ -1,12 +1,21 @@
 import './Main.css'
+import book1 from '../assets/book-1.png'
+import book2 from '../assets/book-2.png'
+import book3 from '../assets/book-3.png'
+import book4 from '../assets/book-4.png'
+import book5 from '../assets/book-5.png'
+import book6 from '../assets/book-6.png'
+import book7 from '../assets/book-7.png'
+import book8 from '../assets/book-8.png'
+import heroImage from '../assets/two-new-books-wrappers-4.jpg'
 
 const books = [
-  { image: '/image/book-1.png', title: 'Book 1', oldPrice: '$50.00', price: '$24.00' },
-  { image: '/image/book-2.png', title: 'Book 2', oldPrice: '$29.00', price: '$17.00' },
-  { image: '/image/book-3.png', title: 'Book 3', oldPrice: '$23.00', price: '$12.00' },
-  { image: '/image/book-4.png', title: 'Book 4', oldPrice: '$25.00', price: '$19.00' },
-  { image: '/image/book-5.png', title: 'Book 5', oldPrice: '$25.00', price: '$20.00' },
-  { image: '/image/book-6.png', title: 'Book 6', oldPrice: '$10.00', price: '$7.00' },
+  { image: book1, title: 'Book 1', oldPrice: '$50.00', price: '$24.00' },
+  { image: book2, title: 'Book 2', oldPrice: '$29.00', price: '$17.00' },
+  { image: book3, title: 'Book 3', oldPrice: '$23.00', price: '$12.00' },
+  { image: book4, title: 'Book 4', oldPrice: '$25.00', price: '$19.00' },
+  { image: book5, title: 'Book 5', oldPrice: '$25.00', price: '$20.00' },
+  { image: book6, title: 'Book 6', oldPrice: '$10.00', price: '$7.00' },
 ]
 
 function Main({ onAddToCart }) {
@@ -23,7 +32,7 @@ function Main({ onAddToCart }) {
         </div>
         <img
           className="hero-image"
-          src="/image/two-new-books-wrappers-4.jpg"
+          src={heroImage}
           alt="Two new books in wrappers"
         />
       </section>
@@ -57,7 +66,7 @@ function Main({ onAddToCart }) {
           <article className="feature-story">
             <img
               className="feature-image"
-              src="/image/book-7.png"
+              src={book7}
               alt="Simple Grace and other botanical books"
             />
             <div className="feature-copy">
@@ -76,7 +85,7 @@ function Main({ onAddToCart }) {
           <article className="feature-story feature-story-reverse">
             <img
               className="feature-image"
-              src="/image/book-8.png"
+              src={book8}
               alt="A collection of books about nature and quiet living"
             />
             <div className="feature-copy">

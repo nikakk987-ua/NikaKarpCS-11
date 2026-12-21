@@ -1,4 +1,5 @@
 import './Header.css'
+import logo from '../assets/logo.png'
 
 const navigation = [
   ['Home', '#home'],
@@ -12,7 +13,7 @@ const navigation = [
 export function Brand() {
   return (
     <a className="brand" href="#home" aria-label="Book Store home">
-      <img src="/image/logo.png" alt="logo" />
+      <img src={logo} alt="logo" />
     </a>
   )
 }
