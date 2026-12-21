@@ -1,0 +1,135 @@
+.site-header {
+  background: #719194;
+  color: #fff;
+}
+
+.header-inner {
+  width: 952px;
+  max-width: 1000px;
+  min-height: 50px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.brand img {
+  width: 120px;
+  height: auto;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-left: auto;
+}
+
+.main-navigation a {
+  color: inherit;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 10px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: opacity 160ms ease;
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus-visible {
+  opacity: 0.72;
+}
+
+.cart-button {
+  position: relative;
+  display: grid;
+  width: 28px;
+  height: 32px;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 3px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.cart-button svg {
+  width: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.cart-count {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  display: grid;
+  width: 13px;
+  height: 13px;
+  place-items: center;
+  border-radius: 6.5px;
+  background: #a9d8de;
+  color: #31555a;
+  font-size: 9px;
+  line-height: 1;
+}
+
+@media (max-width: 1000px) {
+  .header-inner {
+    width: 680px;
+  }
+}
+
+@media (max-width: 680px) {
+  .header-inner {
+    width: 520px;
+    min-height: 0;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 16px;
+    padding-block: 12px 8px;
+  }
+
+  .brand img {
+    width: 112px;
+  }
+
+  .main-navigation {
+    order: 1;
+    width: 520px;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 10px 0 0;
+  }
+
+  .main-navigation a {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-inner,
+  .main-navigation {
+    width: 320px;
+  }
+
+  .main-navigation {
+    gap: 7px;
+  }
+
+  .main-navigation a {
+    font-size: 8px;
+  }
+}
